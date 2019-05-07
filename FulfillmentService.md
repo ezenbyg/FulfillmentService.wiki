@@ -19,7 +19,7 @@
 > 매핑 - 서블릿 : (/control/storageServlet) 
 - adminShoppingProc.java(송장보내기, 송장내역조회, 청구)
 > 매핑 - 서블릿 : (/control/shoppingServlet) 
-- adminPurchasingProc.java(대금지급리스트, 발주내역조회, 상품출고)
+- adminSupplierProc.java(대금지급리스트, 발주내역조회, 상품출고)
 > 매핑 - 서블릿 : (/control/supplierServlet) 
 - adminTransportProc.java(대금지급리스트, 운송내역조회)
 > 매핑 - 서블릿 : (/control/transportServlet) 
