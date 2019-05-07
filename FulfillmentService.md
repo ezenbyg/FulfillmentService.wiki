@@ -86,9 +86,9 @@
 ---
 # package : charge
 
-##ChargeDAO
+## ChargeDAO
 
-##ChargeDTO
+## ChargeDTO
   - private int gAdiminId;	
   - private int gInvoiceId;
   - private String gProductName;
@@ -106,13 +106,13 @@
 ---
 # package : order
 
-##OrderDAO
+## OrderDAO
 
 - Method
   - public void orderProducts(OrderDTO oDto) {}
   - public ArrayList<OrderDTO> getAllOrderLists() {}
 
-##OrderDTO
+## OrderDTO
   - private int oId;
   - private int oAdminId;
   - private int oProductId;
@@ -124,13 +124,13 @@
 ---
 # package : invoice
 
-##InvoiceDAO
+## InvoiceDAO
 
 - Method
   - public void addInvoice(InvoiceDTO vDto) {}
   - public ArrayList<InvoiceDTO> getAllInvoiceLists() {}
 
-##InvoiceDTO
+## InvoiceDTO
   - private int vId;
   - private String vName;
   - private String vTel;
