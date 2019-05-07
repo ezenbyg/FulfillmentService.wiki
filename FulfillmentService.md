@@ -4,7 +4,7 @@
 
 - 패키지(util) : DBManager (DBCP) - 패키지(admin) : AdminDAO, AdminDTO
 - 패키지(customer) : CustomerDAO, CustomerDTO - 패키지(storage) : StorageDAO, StorageDTO
-- 패키지(invoice) : InvoiceDAO, InvoiceDTO - 패키지(purchasing) : PurchasingDAO, PurchasingDTO
+- 패키지(invoice) : InvoiceDAO, InvoiceDTO - 패키지(purchasing) : SupplierDAO, SupplierDTO
 - 패키지(transport) : TransportDAO, TransportDTO - 패키지(charge) : ChargeDAO, ChargeDTO
 - 패키지(pay) : PayDAO, PayDTO - 패키지(order) : OrderDAO, OrderDTO
 - 패키지(release) : ReleaseDAO, ReleaseDTO
@@ -20,7 +20,7 @@
 - adminShoppingProc.java(송장보내기, 송장내역조회, 청구)
 > 매핑 - 서블릿 : (/control/shoppingServlet) 
 - adminPurchasingProc.java(대금지급리스트, 발주내역조회, 상품출고)
-> 매핑 - 서블릿 : (/control/purchasingServlet) 
+> 매핑 - 서블릿 : (/control/supplierServlet) 
 - adminTransportProc.java(대금지급리스트, 운송내역조회)
 > 매핑 - 서블릿 : (/control/transportServlet) 
 
