@@ -11,17 +11,17 @@
 
 ## Controller Class Name & Package Name
 
-- productProc.java(상품목록 리스트 의류, 식품, 가전제품, 스포츠, 가구)
+- ProductProc.java(상품목록 리스트 의류, 식품, 가전제품, 스포츠, 가구)
 > 매핑 - 서블릿 : (/control/productServlet) 
-- loginRegisterProc.java (고객용 로그인, 로그아웃, 회원가입 / 관리자용 로그인 로그아웃)
+- LoginRegisterProc.java (고객용 로그인, 로그아웃, 회원가입 / 관리자용 로그인 로그아웃)
 > 매핑 - 서블릿 : (/control/loginRegisterServlet) 
-- adminStorageProc.java (청구지급조회, 판매내역조회, 매출이익조회, 발주내역 조회, 운송내역조회, 대금청구, 대금지급, 발주, 출고)
+- StorageProc.java (청구지급조회, 판매내역조회, 매출이익조회, 발주내역 조회, 운송내역조회, 대금청구, 대금지급, 발주, 출고)
 > 매핑 - 서블릿 : (/control/storageServlet) 
-- adminShoppingProc.java(송장보내기, 송장내역조회, 청구)
+- ShoppingProc.java(송장보내기, 송장내역조회, 청구)
 > 매핑 - 서블릿 : (/control/shoppingServlet) 
-- adminSupplierProc.java(대금지급리스트, 발주내역조회, 상품출고)
+- SupplierProc.java(대금지급리스트, 발주내역조회, 상품출고)
 > 매핑 - 서블릿 : (/control/supplierServlet) 
-- adminTransportProc.java(대금지급리스트, 운송내역조회)
+- TransportProc.java(대금지급리스트, 운송내역조회)
 > 매핑 - 서블릿 : (/control/transportServlet) 
 
 ---
