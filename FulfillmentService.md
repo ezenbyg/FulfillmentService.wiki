@@ -103,3 +103,40 @@
   - adminsLogin
   - logout
   - register
+---
+# package : order
+
+##OrderDAO
+
+- Method
+  - public void orderProducts(OrderDTO oDto) {}
+  - public ArrayList<OrderDTO> getAllOrderLists() {}
+
+##OrderDTO
+  - private int oId;
+  - private int oAdminId;
+  - private int oProductId;
+  - private int oQuantity;
+  - private int oPrice;
+  - private int oTotalPrice;
+  - private String oDate;
+
+---
+# package : invoice
+
+##InvoiceDAO
+
+- Method
+  - public void addInvoice(InvoiceDTO vDto) {}
+  - public ArrayList<InvoiceDTO> getAllInvoiceLists() {}
+
+##InvoiceDTO
+  - private int vId;
+  - private String vName;
+  - private String vTel;
+  - private String vAddress;
+  - private int vProductId;
+  - private String vProductName;
+  - private int vQuantity;
+  - private String vDate;
+  - private int vAdminId;
