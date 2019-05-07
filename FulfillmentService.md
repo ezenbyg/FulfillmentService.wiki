@@ -23,3 +23,71 @@
 > 매핑 - 서블릿 : (/control/purchasingServlet) 
 - adminTransportProc.java(대금지급리스트, 운송내역조회)
 > 매핑 - 서블릿 : (/control/transportServlet) 
+
+---
+# package : admin 
+
+## AdminDAO
+
+- Method 
+  - public ArrayList<AdminDTO> getAllAdmins() {}
+  - public int verifyIdPassword(String id, String password) {}
+  - public String getLastId() {}
+  - public AdminDTO getOneAdmin(String aUserId) {}
+
+## AdminDTO 
+
+- Variable 
+  - private int aId;
+  - private String aUserId;
+  - private String aName;
+  - private String aPassword;
+
+---
+# package : customer
+
+## CustomerDAO
+
+- Method
+  - public int verifyIdPassword(String cUserId, String password) {}
+  - public ArrayList<CustomerDTO> getAllCustomers() {}
+  - public void addCustomer(CustomerDTO cDto) {}
+  - public String getLastId() {}
+  - public CustomerDTO getOneCustomer(String cUserId) {}
+
+## CustomerDTO 
+
+- Variable 
+  - private int cId;
+  - private String cUserId;
+  - private String cName;
+  - private String cPassword;
+
+---
+# package : storage 
+
+## StorageDAO 
+
+- Method
+  - public ArrayList<StorageDTO> getProducts(int category) {}
+
+## StorageDTO
+
+- Variable 
+  - private int pId;
+  - private String pName;
+  - private String pImgName;
+  - private int pPrice;
+  - private int pQuantity;
+  - private int pAdminId;
+
+---
+# package : control
+
+## LoginRegisterProc
+
+- Action 
+  - customersLogin
+  - adminsLogin
+  - logout
+  - register
