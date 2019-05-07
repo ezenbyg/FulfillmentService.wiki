@@ -7,7 +7,7 @@
 - 패키지(invoice) : InvoiceDAO, InvoiceDTO - 패키지(purchasing) : SupplierDAO, SupplierDTO
 - 패키지(transport) : TransportDAO, TransportDTO - 패키지(charge) : ChargeDAO, ChargeDTO
 - 패키지(pay) : PayDAO, PayDTO - 패키지(order) : OrderDAO, OrderDTO
-- 패키지(release) : ReleaseDAO, ReleaseDTO
+- 패키지(release) : ReleaseDAO, ReleaseDTO - 패키지(charge) : ChargeDAO, ChargeDTO
 
 ## Controller Class Name & Package Name
 
@@ -23,6 +23,8 @@
 > 매핑 - 서블릿 : (/control/supplierServlet) 
 - TransportProc.java(대금지급리스트, 운송내역조회)
 > 매핑 - 서블릿 : (/control/transportServlet) 
+- ChargeProc.java(각 관리자의 청구/지급 및 조회)
+> 매핑 - 서블릿 : (/control/chargeServlet) 
 
 ---
 # package : admin 
@@ -81,6 +83,16 @@
   - private int pQuantity;
   - private int pAdminId;
 
+---
+# package : charge
+
+##ChargeDAO
+
+##ChargeDTO
+  - private int gAdiminId;	
+  - private int gInvoiceId;
+  - private String gProductName;
+  - private String gDate;
 ---
 # package : control
 
