@@ -71,6 +71,8 @@
 
 - Method
   - public ArrayList<StorageDTO> getProducts(int category) {}
+  - public StorageDTO getOneProductList(int pId) {}
+  - public void updateStorage(int pQuantity, int pId) {}
 
 ## StorageDTO
 
@@ -124,6 +126,7 @@
   - public OrderDTO getOneOrderList(int oAdminId, int oProductId) {}
   - public int getCount() {}
   - public ArrayList<OrderDTO> selectJoinAll(int page, int oAdminId) {}
+  - public void updateOrderState(String oState, int oId) {}
 
 ## OrderDTO
   - private int oId;
