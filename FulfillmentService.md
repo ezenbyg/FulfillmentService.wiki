@@ -1,13 +1,19 @@
 # **Welcome to the FulfillmentService_Ezen wiki!**
 
-## Model(DAO, DTO) Class Name & Package Name
+## Model
 
-- 패키지(util) : DBManager (DBCP) - 패키지(admin) : AdminDAO, AdminDTO
-- 패키지(customer) : CustomerDAO, CustomerDTO - 패키지(storage) : StorageDAO, StorageDTO
-- 패키지(invoice) : InvoiceDAO, InvoiceDTO - 패키지(supplier) : SupplierDAO, SupplierDTO
-- 패키지(transport) : TransportDAO, TransportDTO - 패키지(charge) : ChargeDAO, ChargeDTO
-- 패키지(pay) : PayDAO, PayDTO - 패키지(order) : OrderDAO, OrderDTO
-- 패키지(release) : ReleaseDAO, ReleaseDTO - 패키지(charge) : ChargeDAO, ChargeDTO
+- 패키지(util) : DBManager (DBCP) 
+- 패키지(admin) : AdminDAO, AdminDTO
+- 패키지(customer) : CustomerDAO, CustomerDTO 
+- 패키지(storage) : StorageDAO, StorageDTO
+- 패키지(invoice) : InvoiceDAO, InvoiceDTO 
+- 패키지(supplier) : SupplierDAO, SupplierDTO
+- 패키지(transport) : TransportDAO, TransportDTO 
+- 패키지(charge) : ChargeDAO, ChargeDTO
+- 패키지(pay) : PayDAO, PayDTO 
+- 패키지(order) : OrderDAO, OrderDTO
+- 패키지(release) : ReleaseDAO, ReleaseDTO 
+- 패키지(charge) : ChargeDAO, ChargeDTO
 - 패키지(bank) : BankDAO, BankDTO
 
 ## Controller Mapping
