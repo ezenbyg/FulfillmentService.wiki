@@ -10,7 +10,7 @@
 - 패키지(release) : ReleaseDAO, ReleaseDTO - 패키지(charge) : ChargeDAO, ChargeDTO
 - 패키지(bank) : BankDAO, BankDTO
 
-## Controller Class Name & Package Name
+## Controller Mapping
 
 - ProductProc.java(상품목록 리스트 의류, 식품, 가전제품, 스포츠, 가구)
 > 매핑 - 서블릿 : (/control/productServlet) 
