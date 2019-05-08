@@ -152,3 +152,42 @@
   - private int vQuantity;
   - private String vDate;
   - private int vAdminId;
+
+---
+# package : release
+
+## ReleaseDAO
+
+- Method
+  - public ArrayList<ReleaseDTO> getAllReleaseLists() {}
+  - public void addReleaseList(ReleaseDTO rDto) {}
+  - public ReleaseDTO getOneReleaseList(String rTransportId) {}
+  - public void updateReleaseState(ReleaseDTO rDto) {}
+
+## ReleaseDTO
+  - private int rId;
+  - private int rTransportId;
+  - private int rShoppingId;
+  - private int rInvoiceId;
+  - private String rName;
+  - private String rTel;
+  - private String rAddress;
+  - private String rProductName;
+  - private int rQuantity;
+  - private String rDate;
+  - private int rPrice;
+  - private String rState;
+
+---
+# package : bank
+
+## BankDAO
+
+- Method
+  - public ArrayList<BankDTO> getAllBankLists() {}
+  - public void updateBank(BankDTO bDto, int balance) {}
+
+## BankDTO
+  - private String bId;
+  - private int bAdminId;
+  - private int bBalance;
