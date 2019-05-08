@@ -88,10 +88,20 @@
 
 ## ChargeDAO
 
+- Method
+  - public ArrayList<ChargeDTO> getAllChargeLists() {}
+  - public void addChargeList(ChargeDTO gDto) {}
+  - public ChargeDTO getOneChargeList(String gInvoiceId) {}
+
 ## ChargeDTO
-  - private int gAdiminId;	
+
+- Variable
+  - private int gId;
+  - private int gAdminId;
   - private int gInvoiceId;
   - private String gProductName;
+  - private int gQuantity;
+  - private int gPrice;
   - private String gDate;
 ---
 # package : control
@@ -129,6 +139,7 @@
 - Method
   - public void addInvoice(InvoiceDTO vDto) {}
   - public ArrayList<InvoiceDTO> getAllInvoiceLists() {}
+  - public InvoiceDTO getOneInvoice(String vId) {}
 
 ## InvoiceDTO
   - private int vId;
