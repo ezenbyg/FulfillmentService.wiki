@@ -120,8 +120,8 @@
 
 - Method
   - public void orderProducts(OrderDTO oDto) {}
-  - public ArrayList<OrderDTO> getAllOrderLists() {}
-  - public OrderDTO getOneOrderList(int oAdminId) {}
+  - public ArrayList<OrderDTO> getAllOrderLists(int oAdminId) {}
+  - public OrderDTO getOneOrderList(int oAdminId, int oProductId) {}
   - public int getCount() {}
   - public ArrayList<OrderDTO> selectJoinAll(int page, int oAdminId) {}
 
