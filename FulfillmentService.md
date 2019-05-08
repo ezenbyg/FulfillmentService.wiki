@@ -136,6 +136,7 @@
   - private int oPrice;
   - private int oTotalPrice;
   - private String oDate;
+  - private String oState;
 
 ---
 # package : invoice
