@@ -105,6 +105,20 @@
   - private int gPrice;
   - private String gDate;
 ---
+# package : pay
+
+## PayDAO
+
+## PayDTO
+
+   - private int yId;
+   - private int yBankId;
+   - private int yAdminId;
+   - private int yPrice;
+   - private String yDate;
+   - private String yState;
+---
+
 # package : control
 
 ## LoginRegisterProc
