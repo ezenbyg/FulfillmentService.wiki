@@ -205,3 +205,21 @@
   - private String bId;
   - private int bAdminId;
   - private int bBalance;
+
+---
+# package : pay
+
+## PayDAO
+
+- Method
+  - public void addPayList(PayDTO yDto) {}
+  - public ArrayList<PayDTO> getAllPayLists() {}
+  - public void updatePayState(PayDTO yDto) {}
+
+## PayDTO
+  - private int yId;
+  - private int yBankId;
+  - private int yAdminId;
+  - private int yPrice;
+  - private String yDate;
+  - private String yState;
