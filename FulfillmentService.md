@@ -16,16 +16,8 @@
 > 매핑 - 서블릿 : (/control/productServlet) 
 - LoginRegisterProc.java (고객용 로그인, 로그아웃, 회원가입 / 관리자용 로그인 로그아웃)
 > 매핑 - 서블릿 : (/control/loginRegisterServlet) 
-- StorageProc.java (청구지급조회, 판매내역조회, 매출이익조회, 발주내역 조회, 운송내역조회, 대금청구, 대금지급, 발주, 출고)
-> 매핑 - 서블릿 : (/control/storageServlet) 
-- ShoppingProc.java(송장보내기, 송장내역조회, 청구)
-> 매핑 - 서블릿 : (/control/shoppingServlet) 
-- SupplierProc.java(대금지급리스트, 발주내역조회, 상품출고)
-> 매핑 - 서블릿 : (/control/supplierServlet) 
-- TransportProc.java(대금지급리스트, 운송내역조회)
-> 매핑 - 서블릿 : (/control/transportServlet) 
-- ChargeProc.java(각 관리자의 청구/지급 및 조회)
-> 매핑 - 서블릿 : (/control/chargeServlet) 
+- OrderProc.java(발주 및 발주조회) 
+> 매핑 - 서블릿 : (/control/orderServlet)
 
 ---
 # package : admin 
