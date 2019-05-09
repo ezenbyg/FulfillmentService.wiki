@@ -28,6 +28,8 @@
 > 매핑 - 서블릿 : (/control/releaseServlet)
 - ChargeProc.java(청구 및 청구조회)
 > 매핑 - 서블릿 : (/control/chargeServlet)
+- PayProc.java(지급-구매처, 운송회사)
+> 매핑 - 서블릿 : (/control/payServlet)
 
 ---
 # package : admin 
@@ -101,6 +103,9 @@
   - public ArrayList<ChargeDTO> getAllChargeLists() {}
   - public void addChargeList(ChargeDTO gDto) {}
   - public ChargeDTO getOneChargeList(String gInvoiceId) {}
+  - public void updateChargeState(String gState, int gInvoiceId) {}
+  - public int getCount() {}
+  - public ArrayList<ChargeDTO> selectJoinAll(int page, int gAdminId) {}
 
 ## ChargeDTO
 
@@ -108,10 +113,12 @@
   - private int gId;
   - private int gAdminId;
   - private int gInvoiceId;
+  - private String gBankId;
   - private String gProductName;
   - private int gQuantity;
   - private int gPrice;
   - private String gDate;
+  - private String gState;
 
 ---
 # package : control
@@ -203,7 +210,8 @@
 
 - Method
   - public ArrayList<BankDTO> getAllBankLists() {}
-  - public void updateBank(BankDTO bDto, int balance) {}
+  - public void updateBank(BankDTO bDto, int bBalance, String operator) {}
+  - public BankDTO getOneBankList(int bAdminId) {}
 
 ## BankDTO
   - private String bId;
@@ -216,14 +224,23 @@
 ## PayDAO
 
 - Method
+  - public ArrayList<PayDTO> getTransportList() {}
+  - public int listCount(int rTransportId) {}
+  - public ArrayList<PayDTO> searchTransprotList(int searchId) {}
   - public void addPayList(PayDTO yDto) {}
+  - public PayDTO getBank(int rTransportId) {}
+  - public void updateBank(int totalPrice,int rTransportId) {}
   - public ArrayList<PayDTO> getAllPayLists() {}
-  - public void updatePayState(PayDTO yDto) {}
+  - public int getCount() {}
 
 ## PayDTO
   - private int yId;
-  - private int yBankId;
+  - private String yBankId;
   - private int yAdminId;
   - private int yPrice;
   - private String yDate;
   - private String yState;
+  - private int rTransportId;
+  - private String rDate;
+  - private String bId;
+  - private int bBalance;
