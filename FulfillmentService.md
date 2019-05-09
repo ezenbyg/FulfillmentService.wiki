@@ -72,9 +72,13 @@
 ## StorageDAO 
 
 - Method
-  - public ArrayList<StorageDTO> getProducts(int category) {}
+  - public ArrayList<StorageDTO> getAllProducts() {}
   - public StorageDTO getOneProductList(int pId) {}
+  - public StorageDTO getOneProductByName(String pName) {}
   - public void updateStorage(int pQuantity, int pId) {}
+  - public ArrayList<StorageDTO> getTitleProducts(int category, int page) {}
+  - public int getCount() {}
+  - public ArrayList<StorageDTO> getSearchProduct(String word) {}
 
 ## StorageDTO
 
@@ -149,6 +153,7 @@
   - public void addInvoice(InvoiceDTO vDto) {}
   - public ArrayList<InvoiceDTO> getAllInvoiceLists() {}
   - public InvoiceDTO getOneInvoice(String vId) {}
+  - public void updateInvoiceState(String vState, int vId) {}
 
 ## InvoiceDTO
   - private int vId;
@@ -160,6 +165,7 @@
   - private int vQuantity;
   - private String vDate;
   - private int vAdminId;
+  - private String vState;
 
 ---
 # package : release
@@ -171,6 +177,8 @@
   - public void addReleaseList(ReleaseDTO rDto) {}
   - public ReleaseDTO getOneReleaseList(String rTransportId) {}
   - public void updateReleaseState(ReleaseDTO rDto) {}
+  - public int getCount() {}
+  - public ArrayList<ReleaseDTO> selectJoinAll(int page, int rTransportId) {}
 
 ## ReleaseDTO
   - private int rId;
