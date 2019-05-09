@@ -24,6 +24,8 @@
 > 매핑 - 서블릿 : (/control/loginRegisterServlet) 
 - OrderProc.java(발주 및 발주조회) 
 > 매핑 - 서블릿 : (/control/orderServlet)
+- ReleaseProc.java(출고 및 운송내역 조회)
+> 매핑 - 서블릿 : (/control/releaseServlet)
 
 ---
 # package : admin 
